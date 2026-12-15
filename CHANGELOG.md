@@ -9,9 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.5.6] - 2026-12-15
 
-### Updated
+### Deprecated
 
-- README: this package is deprecated. The README points to `@fastly/compute-js-static-publish/hono` (8.1 or later).
+- This package. Use `@fastly/compute-js-static-publish/hono` (8.1 or later). The README says this.
 
 ## [0.5.5] - 2026-11-06
 
